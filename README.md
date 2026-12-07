@@ -1,5 +1,7 @@
 # A Bifocal View of Inconsistency: When Logic Meets Statistics
 
+[![DOI](https://zenodo.org/badge/github/1487134403.svg)](https://doi.org/10.5281/zenodo.24939987)
+
 Code for the paper *A Bifocal View of Inconsistency: When Logic Meets
 Statistics* (AAAI-27). It compares statistical error models with logical
 repair semantics (ABox Repair, AR, and Closed ABox Repair, CAR) on the same
