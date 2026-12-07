@@ -1,0 +1,8 @@
+# Python 3.11.11. Used by pairwise_comparisons/ (repairs, experiments, plots).
+# Install with:  pip install -r requirements.txt
+# The PDF figures also need rsvg-convert (librsvg); see README.md.
+matplotlib==3.10.7
+networkx==3.6
+numpy==2.3.5
+ortools==9.14.6206
+pandas==2.3.3

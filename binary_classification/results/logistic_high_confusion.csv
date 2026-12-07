@@ -1,0 +1,13 @@
+"method","truth","predicted","n"
+"logistic regression","0","0",99
+"logistic regression","1","0",0
+"logistic regression","0","1",5
+"logistic regression","1","1",96
+"logistic regression","0","NA",0
+"logistic regression","1","NA",0
+"cardinality-AR","0","0",101
+"cardinality-AR","1","0",0
+"cardinality-AR","0","1",2
+"cardinality-AR","1","1",96
+"cardinality-AR","0","NA",1
+"cardinality-AR","1","NA",0

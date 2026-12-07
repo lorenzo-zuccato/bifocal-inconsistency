@@ -1,0 +1,18 @@
+# Python and R
+__pycache__/
+.Rhistory
+.RData
+
+# Editors and OS
+.vscode/
+.DS_Store
+
+# Figure previews and scratch files
+**/plots/preview/
+*.bak
+*.tmp
+*.log
+scratch/
+
+# Notes for the coding assistant
+CLAUDE.md
